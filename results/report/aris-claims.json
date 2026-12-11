@@ -1,0 +1,102 @@
+[
+  {
+    "id": "eurosat-preview_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 64.93
+  },
+  {
+    "id": "eurosat-all_fine_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 83.93
+  },
+  {
+    "id": "eurosat-gain_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 75.24
+  },
+  {
+    "id": "eurosat-error_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 74.52
+  },
+  {
+    "id": "eurosat-delta_pp",
+    "source": "results/report/paper-numbers.json",
+    "value": 0.72
+  },
+  {
+    "id": "eurosat-ci_low",
+    "source": "results/report/paper-numbers.json",
+    "value": 0.41
+  },
+  {
+    "id": "eurosat-ci_high",
+    "source": "results/report/paper-numbers.json",
+    "value": 1.02
+  },
+  {
+    "id": "eurosat-single_multiscale_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 68.51
+  },
+  {
+    "id": "eurosat-single_fixed_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 81.4
+  },
+  {
+    "id": "eurosat-test_scenes",
+    "source": "results/report/paper-numbers.json",
+    "value": 5400
+  },
+  {
+    "id": "ucmerced-preview_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 70.24
+  },
+  {
+    "id": "ucmerced-all_fine_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 84.6
+  },
+  {
+    "id": "ucmerced-gain_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 78.49
+  },
+  {
+    "id": "ucmerced-error_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 77.86
+  },
+  {
+    "id": "ucmerced-delta_pp",
+    "source": "results/report/paper-numbers.json",
+    "value": 0.63
+  },
+  {
+    "id": "ucmerced-ci_low",
+    "source": "results/report/paper-numbers.json",
+    "value": -0.71
+  },
+  {
+    "id": "ucmerced-ci_high",
+    "source": "results/report/paper-numbers.json",
+    "value": 1.79
+  },
+  {
+    "id": "ucmerced-single_multiscale_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 69.13
+  },
+  {
+    "id": "ucmerced-single_fixed_pct",
+    "source": "results/report/paper-numbers.json",
+    "value": 85.0
+  },
+  {
+    "id": "ucmerced-test_scenes",
+    "source": "results/report/paper-numbers.json",
+    "value": 420
+  }
+]

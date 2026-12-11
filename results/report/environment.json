@@ -1,0 +1,18 @@
+{
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "Pillow": "11.3.0",
+    "matplotlib": "3.10.8",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "torch": "2.12.0.dev20260407+cu128"
+  },
+  "model_fit_count": 24,
+  "total_recorded_fit_seconds": 706.787,
+  "heldout_images": 5820,
+  "primary_routing_cells": 144,
+  "additional_control_cells": 24,
+  "technical_checks": "primary replay and single-stream replay required separately",
+  "script_sha256": "6ea5ecdc42ebfa1b2daa5f9f0c6d0619cf796742194eccd58946901dd61ef1c0"
+}

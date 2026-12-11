@@ -1,0 +1,14 @@
+{
+  "eurosat": {
+    "policy_seed_budget_cells": 72,
+    "batch_decisions": 6120,
+    "unique_test_images": 5400,
+    "status": "PASS"
+  },
+  "ucmerced": {
+    "policy_seed_budget_cells": 72,
+    "batch_decisions": 504,
+    "unique_test_images": 420,
+    "status": "PASS"
+  }
+}

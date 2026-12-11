@@ -1,0 +1,27 @@
+# Research workflow and review record
+
+This course study used ARIS revision `ae2e4ae49d12ed8cce01f4927c43c7ade97271df` through its Markdown research modules and numerical evidence checker. Codex acted as the research executor. An independent Codex context reviewed the protocol, then the numerical claims, then the manuscript. It was a same-model-family technical review. The formal cross-family ARIS integrity verdict was unavailable. No course review or venue decision is represented here.
+
+## Planning and experiment execution
+
+1. **Experiment plan.** Before computing test accuracies, the executor wrote [the primary protocol](PROTOCOL.md). It separates the conditional routing question from general claims about transmitting imagery. It freezes a 25% primary allowance, the matched supervised comparator, splits, seed IDs, secondary allowances and the paired interval.
+2. **Design critique.** The independent reviewer requested explicit treatment of nonpositive scores, short terminal batches, accountancy for metadata, split provenance and the difference between the two learning targets. [Implementation responses](DESIGN_REVIEW.md) were recorded before test scoring.
+3. **Execution.** The main comparison trained twelve image classifiers, then fitted matched tree regressors on the calibration splits. After primary results were known, a [single-stream control](SINGLE_STREAM.md) trained six scale-augmented classifiers. The 25% common side was identical in every batch within each corpus, permitting a further [dedicated-scale comparison](FIXED_SCALE.md) with six additional classifiers. All use the same held-out scenes. The chronology distinguishes these controls from the primary endpoint.
+4. **Result-to-claim.** The published rows and probabilities were replayed independently of the original packing function. All 144 main condition cells, 6,624 underlying batch decisions, calibration/test prediction indices, class-level counts, and the actual matched ceilings for the controls were checked. The upstream ARIS utility `tools/evidence_check.py` (SHA-256 `2edbd901d760d22e7e43a14e8e88ab0e089303f489055cd9b5e9d1f4dce50382`) was executed on the 20 key numeric claims. It found each cited value in the synchronized export. The checker tests existence; numeric and inferential support were examined separately.
+5. **Paper writing and review.** The manuscript was written in English in the official named-author CVPR 2026 LaTeX format. The reviewer checked the identity relating repairs/harms to correct counts, the comparison on the smaller corpus, the scope of the hindsight bound, and the actual bytes and information available to the single-stream controls. The final text makes the post-primary chronology explicit, restricts the result to the tested splits and quarter-budget comparison, and cites the table that includes the cost-normalization ablation.
+
+## Claim register
+
+| Claim in this study | Evidence and scope |
+| --- | --- |
+| The signed target improves quarter-budget routing relative to predicted preview error on EuroSAT. | +0.72 percentage points, 95% paired batch interval [0.41, 1.02]. The individual model pairs gain 45, 42 and 29 correct scenes. Applies to the longitude split and fixed model pairs. |
+| UC Merced establishes a preferred learned target. | Unresolved. +0.63 points [−0.71, 1.79] from seven batches. A direct uncertainty ranking scores higher than both fitted per-byte rankings at this operating point. |
+| The unconditional decision to send previews is justified by these routing results. | The post-primary dedicated single-stream control reaches 81.40% and 85.00% at the quarter-budget ceilings. It produces no advance classification and sends fewer bytes on both corpora. |
+| The hindsight curve is achievable by a learned system, or is an upper bound for all coders. | Unsupported. It is the exact upper bound for binary replacement with the two fixed classifiers, the recorded file lengths and these batch caps. |
+| The experiments measure spacecraft response time or energy. | Outside the experimental endpoints. Bytes are measured JPEG payloads; decisions and caps are offline replay. |
+
+[Numeric claim sheet](../results/report/paper-numbers.json) · [ARIS check input](../results/report/aris-claims.json) · [ARIS check output](../results/report/aris-evidence.json) · [Primary technical replay](../results/logs/replay.json) · [Single-stream replay](../results/logs/control-check.log) · [Environment and fit count](../results/report/environment.json)
+
+## Upstream inputs
+
+[ARIS source](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/ae2e4ae49d12ed8cce01f4927c43c7ade97271df) · [Experiment planning](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/experiment-plan/SKILL.md) · [Result-to-claim](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/result-to-claim/SKILL.md) · [Evidence checker](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/tools/evidence_check.py) · [Paper workflow](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/paper-write/SKILL.md) · [Official CVPR 2026 author kit](https://github.com/cvpr-org/author-kit/tree/12909ae437f6dbc7435069cfdb4ca44c18e6a02f)

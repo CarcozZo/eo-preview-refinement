@@ -1,0 +1,32 @@
+{
+  "archive": "euro.zip",
+  "sha256": "8ebea626349354c5328b142b96d0430e647051f26efc2dc974c843f25ecf70bd",
+  "split_sha256": {
+    "train": "2db7d455afb8dcbca898ea19a00f1f90c091734efdbba89e22aaf24056da243f",
+    "val": "6c758477604b7057a0fd990d7f6327b63b99a6725aac11a6a9d0174a7fdd8f0b",
+    "test": "de22dec83d350cac3b3e4ca8e285cb6733c81ab94bf5bcf9213a567993402452"
+  },
+  "counts": {
+    "train": 16200,
+    "cal": 5400,
+    "test": 5400
+  },
+  "duplicates": [],
+  "labels": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "fine_side": 64,
+  "preview_side": 16,
+  "pillow": "11.3.0",
+  "jpeg": "8.0",
+  "python": "3.10.19"
+}

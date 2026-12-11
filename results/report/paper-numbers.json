@@ -1,0 +1,36 @@
+{
+  "eurosat": {
+    "preview_pct": 64.93,
+    "all_fine_pct": 83.93,
+    "gain_pct": 75.24,
+    "error_pct": 74.52,
+    "delta_pp": 0.72,
+    "ci_low": 0.41,
+    "ci_high": 1.02,
+    "gain_correct_by_seed": [
+      45,
+      42,
+      29
+    ],
+    "single_multiscale_pct": 68.51,
+    "single_fixed_pct": 81.4,
+    "test_scenes": 5400
+  },
+  "ucmerced": {
+    "preview_pct": 70.24,
+    "all_fine_pct": 84.6,
+    "gain_pct": 78.49,
+    "error_pct": 77.86,
+    "delta_pp": 0.63,
+    "ci_low": -0.71,
+    "ci_high": 1.79,
+    "gain_correct_by_seed": [
+      -2,
+      8,
+      2
+    ],
+    "single_multiscale_pct": 69.13,
+    "single_fixed_pct": 85.0,
+    "test_scenes": 420
+  }
+}

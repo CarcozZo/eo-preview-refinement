@@ -1,0 +1,45 @@
+{
+  "archive": "ucmerced.zip",
+  "sha256": "06c539ef28703a58fb07bd2837991ac7c48b813b00bb12ac197efd813a18daeb",
+  "split_sha256": {},
+  "counts": {
+    "train": 1260,
+    "cal": 419,
+    "test": 420
+  },
+  "duplicates": [
+    {
+      "removed": "airplane/airplane02.tif",
+      "kept": "airplane/airplane01.tif",
+      "split": "cal"
+    }
+  ],
+  "labels": [
+    "agricultural",
+    "airplane",
+    "baseballdiamond",
+    "beach",
+    "buildings",
+    "chaparral",
+    "denseresidential",
+    "forest",
+    "freeway",
+    "golfcourse",
+    "harbor",
+    "intersection",
+    "mediumresidential",
+    "mobilehomepark",
+    "overpass",
+    "parkinglot",
+    "river",
+    "runway",
+    "sparseresidential",
+    "storagetanks",
+    "tenniscourt"
+  ],
+  "fine_side": 128,
+  "preview_side": 16,
+  "pillow": "11.3.0",
+  "jpeg": "8.0",
+  "python": "3.10.19"
+}

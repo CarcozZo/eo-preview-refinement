@@ -1,0 +1,147 @@
+{
+  "results": [
+    {
+      "id": "eurosat-preview_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "64.93",
+      "status": "verified",
+      "detail": "'64.93' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "eurosat-all_fine_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "83.93",
+      "status": "verified",
+      "detail": "'83.93' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "eurosat-gain_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "75.24",
+      "status": "verified",
+      "detail": "'75.24' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "eurosat-error_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "74.52",
+      "status": "verified",
+      "detail": "'74.52' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "eurosat-delta_pp",
+      "source": "results/report/paper-numbers.json",
+      "value": "0.72",
+      "status": "verified",
+      "detail": "'0.72' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "eurosat-ci_low",
+      "source": "results/report/paper-numbers.json",
+      "value": "0.41",
+      "status": "verified",
+      "detail": "'0.41' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "eurosat-ci_high",
+      "source": "results/report/paper-numbers.json",
+      "value": "1.02",
+      "status": "verified",
+      "detail": "'1.02' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "eurosat-single_multiscale_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "68.51",
+      "status": "verified",
+      "detail": "'68.51' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "eurosat-single_fixed_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "81.4",
+      "status": "verified",
+      "detail": "'81.4' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "eurosat-test_scenes",
+      "source": "results/report/paper-numbers.json",
+      "value": "5400",
+      "status": "verified",
+      "detail": "'5400' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "ucmerced-preview_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "70.24",
+      "status": "verified",
+      "detail": "'70.24' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "ucmerced-all_fine_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "84.6",
+      "status": "verified",
+      "detail": "'84.6' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "ucmerced-gain_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "78.49",
+      "status": "verified",
+      "detail": "'78.49' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "ucmerced-error_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "77.86",
+      "status": "verified",
+      "detail": "'77.86' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "ucmerced-delta_pp",
+      "source": "results/report/paper-numbers.json",
+      "value": "0.63",
+      "status": "verified",
+      "detail": "'0.63' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "ucmerced-ci_low",
+      "source": "results/report/paper-numbers.json",
+      "value": "-0.71",
+      "status": "verified",
+      "detail": "'-0.71' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "ucmerced-ci_high",
+      "source": "results/report/paper-numbers.json",
+      "value": "1.79",
+      "status": "verified",
+      "detail": "'1.79' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "ucmerced-single_multiscale_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "69.13",
+      "status": "verified",
+      "detail": "'69.13' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "ucmerced-single_fixed_pct",
+      "source": "results/report/paper-numbers.json",
+      "value": "85.0",
+      "status": "verified",
+      "detail": "'85.0' found in results/report/paper-numbers.json"
+    },
+    {
+      "id": "ucmerced-test_scenes",
+      "source": "results/report/paper-numbers.json",
+      "value": "420",
+      "status": "verified",
+      "detail": "'420' found in results/report/paper-numbers.json"
+    }
+  ],
+  "summary": {
+    "verified": 20
+  }
+}

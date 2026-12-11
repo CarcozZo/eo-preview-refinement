@@ -1,0 +1,3 @@
+eurosat 25% {"seed_accuracy": [69.96296296296296, 64.98148148148148, 70.5925925925926], "single_accuracy": 68.51234567901236, "two_accuracy": 75.24074074074075, "single_bytes": 960.0887037037037, "two_bytes": 1006.6361728395062, "cap_per_scene": 1010.9096296296296, "uniform_sides": {"48": 85}, "utilization": 0.94972752812282, "batches": 85}
+ucmerced 25% {"seed_accuracy": [70.47619047619048, 65.71428571428571, 71.19047619047619], "single_accuracy": 69.12698412698414, "two_accuracy": 78.4920634920635, "single_bytes": 1763.3238095238096, "two_bytes": 2172.774603174603, "cap_per_scene": 2190.995238095238, "uniform_sides": {"64": 7}, "utilization": 0.8048049483926635, "batches": 7}
+PASS: per-batch caps, sides, bytes, predictions and totals
